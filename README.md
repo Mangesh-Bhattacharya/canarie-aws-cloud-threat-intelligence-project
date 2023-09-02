@@ -79,7 +79,7 @@ Detailed instructions for setting up and using the Booster Pack can be found in 
 
 ## License
 
-This project is licensed under the [LICENCE.md] - see the [LICENSE.md](LICENSE.md) file for details.
+This project is licensed under the LICENCE.md - see the [LICENSE.md](LICENSE.md) file for details.
 
 ## Acknowledgments
 
