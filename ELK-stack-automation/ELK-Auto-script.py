@@ -5,7 +5,7 @@
 #
 ###### Ameya Cloud Solutions - Booster Pack Project ######
 ###### CEO Ganesan Vertiselvan      ######
-###### Proj. Mgr. Pankaj Sharma     ######
+###### Proj. Mgr. Pankaj Kaushika   ######
 ###### DS-Int. Mangesh Bhattachayra ######
 #
 #
