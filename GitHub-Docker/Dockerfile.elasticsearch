@@ -1,0 +1,11 @@
+# Use the official Elasticsearch image as the base
+FROM docker.elastic.co/elasticsearch/elasticsearch:8.9.1
+
+# Copy your custom Elasticsearch configuration (elasticsearch.yml)
+COPY elasticsearch.yml /usr/share/elasticsearch/config/elasticsearch.yml
+
+# Expose Elasticsearch ports
+EXPOSE 9200 9300
+
+# Start Elasticsearch
+CMD ["elasticsearch"]

@@ -1,0 +1,29 @@
+version: '3'
+services:
+  elasticsearch:
+    build:
+      context: .
+      dockerfile: Dockerfile.elasticsearch
+    container_name: elasticsearch
+    ports:
+      - "9200:9200"
+    environment:
+      - discovery.type=single-node
+
+  logstash:
+    build:
+      context: .
+      dockerfile: Dockerfile.logstash
+    container_name: logstash
+    volumes:
+      - ./logstash-config/:/usr/share/logstash/pipeline/
+    ports:
+      - "5000:5000"
+
+  kibana:
+    build:
+      context: .
+      dockerfile: Dockerfile.kibana
+    container_name: kibana
+    ports:
+      - "5601:5601"

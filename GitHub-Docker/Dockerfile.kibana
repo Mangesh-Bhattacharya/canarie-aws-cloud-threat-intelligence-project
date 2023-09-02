@@ -1,0 +1,8 @@
+# Use the official Kibana image as the base
+FROM docker.elastic.co/kibana/kibana:8.9.1
+
+# Expose Kibana port
+EXPOSE 5601
+
+# Start Kibana
+CMD ["kibana"]
