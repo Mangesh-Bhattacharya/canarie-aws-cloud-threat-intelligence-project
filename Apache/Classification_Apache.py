@@ -21,7 +21,7 @@ ax2 = axes[1]
 ax2.pie(status_counts.values, labels=status_counts.index, autopct='%1.1f%%',
     colors=['green', 'red'])
 ax2.set_title('Apache Log Classification')
-plt.tight_layout(); #**Question:** What is your takeaway from this visualization? **Answer**: The pie charts shows that most of the logs are related to error
+plt.tight_layout();
 
 # Adjust layout
 plt.tight_layout()
