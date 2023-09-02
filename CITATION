@@ -1,7 +1,14 @@
 @inproceedings{Loghub,
-  author       = {Ganesan Vetriselvan and
-  		  Pankaj Kaushika and
-  		  Mangesh Bhattacharya},
+  author       = { 
+                  Jieming Zhu and
+                  Shilin He and
+                  Pinjia He and
+                  Jinyang Liu and
+                  Michael R. Lyu and
+                  Ganesan Vetriselvan and
+                  Pankaj Kaushika and
+                  Mangesh Bhattacharya
+                },
   title        = {Loghub: {A} Large Collection of System Log Datasets for AI-driven 
                   Log Analytics},
   booktitle    = {IEEE International Symposium on Software Reliability Engineering (ISSRE)},
