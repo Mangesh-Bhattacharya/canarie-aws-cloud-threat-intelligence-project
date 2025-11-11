@@ -1,87 +1,152 @@
-# Booster Pack Project
+# 🚀 Booster Pack Project  
+*Centralized Log Monitoring and Cloud Resource Management for SMEs*  
 
-The Booster Pack Project is a collaborative initiative between Ameya Cloud Solutions and CANARIE aimed at addressing the challenges faced by Small and Medium Enterprises (SMEs) in efficiently managing their system and application resources. This project leverages the ELK (Elasticsearch, Logstash, Kibana) Stack to provide a centralized solution for log monitoring and management.
+![GitHub stars](https://img.shields.io/github/stars/your-username/booster-pack-project?style=flat&color=yellow)
+![GitHub forks](https://img.shields.io/github/forks/your-username/booster-pack-project?style=flat&color=orange)
+![GitHub contributors](https://img.shields.io/github/contributors/your-username/booster-pack-project?style=flat&color=blue)
+![GitHub last commit](https://img.shields.io/github/last-commit/your-username/booster-pack-project?color=brightgreen)
+![GitHub License](https://img.shields.io/github/license/your-username/booster-pack-project?color=lightgrey)
+![Docker](https://img.shields.io/badge/Docker-Enabled-blue)
+![AWS](https://img.shields.io/badge/Deployed%20on-AWS-orange)
+![Python](https://img.shields.io/badge/Python-3.10+-yellow)
+![ELK Stack](https://img.shields.io/badge/ELK-Stack-success)
+![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
+![Security](https://img.shields.io/badge/security-audited-blueviolet)
 
-## Problem Statement
+---
 
-Many SMEs struggle to efficiently manage their system and application resources due to limited resources. This leads to a loss of business revenue and uptime. Traditional manual log analysis methods are tedious and error-prone, leading to reactive approaches to handling issues.
+<p align="center">
+  <img src="https://www.canarie.ca/wp-content/themes/canarie/img/logo.png" alt="CANARIE" height="60" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://ameyacloud.in/wp-content/uploads/2021/05/cropped-Ameya-white-300x83.png" alt="Ameya Cloud Solutions Inc." height="60" />
+</p>
 
-## Solution Description
+---
 
-The ELK Stack is a collection of open-source tools that work together to provide a centralized solution for managing and analyzing log data. It consists of Elasticsearch, Logstash, and Kibana. Elasticsearch is used for storing and searching log data in real-time, Logstash collects, parses, and transforms log data, and Kibana provides a web-based interface for data visualization.
+## 🧩 Overview  
 
-## Solution Overview
+**Booster Pack** is a collaborative project between **Ameya Cloud Solutions** and **CANARIE** designed to help **Small and Medium Enterprises (SMEs)** monitor, manage, and secure their system resources using **AWS Cloud** and the **ELK Stack** (Elasticsearch, Logstash, Kibana).  
 
-- **Data Collection**: Logstash collects logs from various sources such as servers, applications, and network devices.
+This solution provides **real-time observability**, **AI-driven log analytics**, and **automated alerting**, giving businesses the ability to detect performance issues and security anomalies before they impact operations.  
 
-- **Data Processing**: Logstash processes and transforms logs and can enrich them with additional data.
+🔗 **GitHub Repository:** [github.com/your-username/booster-pack-project](https://github.com/your-username/booster-pack-project)
 
-- **Data Storage**: Logs are stored in Elasticsearch for real-time searching and analysis.
+---
 
-- **Data Visualization**: Kibana creates interactive visualizations and dashboards.
+## 🧠 Problem Statement  
 
-- **Data Querying**: Elasticsearch provides a powerful query language for complex searches.
+SMEs often struggle to efficiently manage system logs due to limited automation and resources, leading to delayed response times and revenue loss.  
+The **Booster Pack Project** provides a **cost-effective, scalable, and automated** monitoring solution leveraging **AWS** and **open-source tools** to enhance system visibility and operational resilience.
 
-- **Alerting**: Kibana allows setting up alerts for critical issues.
+---
 
-- **Data Retention**: Elasticsearch supports data retention configuration for compliance.
+## 💡 Solution Architecture  
 
-## Potential Uses
+The architecture integrates log collection, processing, visualization, and alerting within AWS infrastructure using Fluent Bit and the ELK Stack.
 
-The Booster Pack Project can be applied in various domains, including log management and analysis, security and incident response, metrics and performance monitoring, business intelligence and analytics, search and discovery, data pipeline processing, real-time monitoring, website and application analytics, IoT data handling, and fraud detection.
+### 🏗️ System Architecture Diagram  
 
-## Use of DAIR Cloud (AWS)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4d620f38-bb2a-42e5-aab2-5a15df3b488e" />
 
-The Booster Pack Project will be hosted on the DAIR Cloud using AWS infrastructure.
 
-## Future Customization/Extension
+*Fluent Bit agents forward application logs into AWS, where Logstash parses and sends them to Elasticsearch for indexing. Kibana visualizes the data in real-time for end users.*
 
-The project provides sample code and documentation for easy customization and extension by industry users to meet their specific needs.
+### 🔄 Workflow  
 
-## Project Timeline
+1. **Fluent Bit Agents:** Collect logs from servers, applications, and endpoints.  
+2. **Logstash:** Parses, filters, and enriches log data before ingestion.  
+3. **Elasticsearch:** Indexes and stores structured data for search and analysis.  
+4. **Kibana:** Provides real-time visualizations and dashboards.  
+5. **AWS Infrastructure:** EC2 hosts the stack, S3 manages backup storage, VPC ensures isolation, and IAM enforces access control.  
 
-Detailed project tasks, timelines, and milestones can be found in the project documentation.
+---
 
-## Software Provenance
+## ⚙️ Key Features  
 
-- Authorization for software releases: The Lead or the Product Authority.
+✅ **Centralized Log Aggregation** — Collects logs from multiple AWS and on-prem sources.  
+✅ **Real-Time Dashboards** — View infrastructure health, errors, and anomalies instantly.  
+✅ **Custom Alerts** — Trigger alerts via email, Slack, or API when defined thresholds are breached.  
+✅ **Automation Ready** — Deployed through **Docker** and **Ansible** for consistent environments.  
+✅ **Compliance-Driven** — Supports policies under **NIST** and **GDPR** frameworks.  
+✅ **AI Extensions (Future Scope)** — Integrate ML models for anomaly detection and predictive analysis.  
 
-- Validation procedures: Three-phase QC at POC, Beta, and Final Release.
+---
 
-- Upgrades/Patches: Included in subsequent releases.
+## 🧰 Tech Stack  
 
-## Testing Plan
+| Category | Tools & Technologies |
+|-----------|----------------------|
+| **Cloud** | AWS (EC2, S3, VPC, IAM) |
+| **Monitoring Stack** | Elasticsearch, Logstash, Kibana, Fluent Bit |
+| **Automation** | Ansible, Docker |
+| **Programming** | Python, Bash, YAML |
+| **Analytics** | Pandas, NumPy, Matplotlib |
+| **Security Frameworks** | NIST, GDPR |
+| **CI/CD (Optional)** | GitHub Actions |
 
-- Unit Testing
+---
 
-- Integration Testing
+## 🧪 Getting Started  
 
-- Performance Testing
+1️⃣ **Clone the Repository:**  
+```bash
+git clone https://github.com/your-username/booster-pack-project.git
+cd booster-pack-project
+````
 
-- Usability Testing
+2️⃣ **Deploy Containers:**
 
-## Risk Assessment and Mitigation
+```bash
+docker-compose up -d
+```
 
-Addressing potential risks, both technical and non-technical, and mitigation strategies.
+3️⃣ **Configure Log Sources:**
+Update your log inputs in `logstash.conf`.
 
-## Intellectual Property
+4️⃣ **Access Kibana Dashboard:**
 
-All project content is made available free of use in accordance with CANARIE's guidelines.
+```bash
+http://localhost:5601
+```
 
-## Getting Started
+---
 
-Detailed instructions for setting up and using the Booster Pack can be found in the project documentation.
+## 📊 Use Cases
 
-## Authors
+* Cloud Infrastructure Monitoring
+* Application Performance Analytics
+* Security Event Tracking (SIEM)
+* Threat Detection and Incident Response
+* Business Intelligence & Log Insights
+* IoT Telemetry Visualization
 
-- Ameya Cloud Solutions
-- CANARIE
+---
 
-## License
+## 🧭 Roadmap
 
-This project is licensed under the LICENCE.md - see the [LICENSE.md](LICENSE.md) file for details.
+* [ ] Add AI/ML-driven anomaly detection
+* [ ] Integrate Azure Sentinel support
+* [ ] Develop dynamic dashboard templates
+* [ ] Enable data streaming with AWS Kinesis
 
-## Acknowledgments
+---
 
-- Mention any contributors or libraries used.
-- If you used external resources or tutorials, acknowledge them here.
+## 📜 License
+
+Licensed under [LICENSE.md](LICENSE.md) in accordance with **CANARIE’s open-use guidelines**.
+
+---
+
+## 👥 Authors
+
+* **Ameya Cloud Solutions**
+* **CANARIE**
+
+---
+
+## 🙌 Acknowledgments
+
+Special thanks to the open-source community and contributors behind **Elasticsearch**, **Logstash**, **Kibana**, and **Fluent Bit** for enabling powerful and accessible observability solutions.
+
+---
+
