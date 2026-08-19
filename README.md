@@ -1,17 +1,16 @@
 # 🚀 Booster Pack Project  
 *Centralized Log Monitoring and Cloud Resource Management for SMEs*  
 
-![GitHub stars](https://img.shields.io/github/stars/your-username/booster-pack-project?style=flat&color=yellow)
-![GitHub forks](https://img.shields.io/github/forks/your-username/booster-pack-project?style=flat&color=orange)
-![GitHub contributors](https://img.shields.io/github/contributors/your-username/booster-pack-project?style=flat&color=blue)
-![GitHub last commit](https://img.shields.io/github/last-commit/your-username/booster-pack-project?color=brightgreen)
-![GitHub License](https://img.shields.io/github/license/your-username/booster-pack-project?color=lightgrey)
+![GitHub stars](https://img.shields.io/github/stars/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project?style=flat&color=yellow)
+![GitHub forks](https://img.shields.io/github/forks/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project?style=flat&color=orange)
+![GitHub contributors](https://img.shields.io/github/contributors/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project?style=flat&color=blue)
+![GitHub last commit](https://img.shields.io/github/last-commit/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project?color=brightgreen)
+![GitHub License](https://img.shields.io/github/license/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project?color=lightgrey)
 ![Docker](https://img.shields.io/badge/Docker-Enabled-blue)
 ![AWS](https://img.shields.io/badge/Deployed%20on-AWS-orange)
 ![Python](https://img.shields.io/badge/Python-3.10+-yellow)
 ![ELK Stack](https://img.shields.io/badge/ELK-Stack-success)
-![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
-![Security](https://img.shields.io/badge/security-audited-blueviolet)
+[![Security Scan](https://github.com/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project/actions/workflows/security.yml/badge.svg)](https://github.com/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project/actions/workflows/security.yml)
 
 ---
 
