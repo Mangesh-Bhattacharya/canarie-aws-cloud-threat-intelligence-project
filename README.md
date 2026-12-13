@@ -1,17 +1,14 @@
 # 🚀 Booster Pack Project  
 *Centralized Log Monitoring and Cloud Resource Management for SMEs*  
 
-![GitHub stars](https://img.shields.io/github/stars/your-username/booster-pack-project?style=flat&color=yellow)
-![GitHub forks](https://img.shields.io/github/forks/your-username/booster-pack-project?style=flat&color=orange)
-![GitHub contributors](https://img.shields.io/github/contributors/your-username/booster-pack-project?style=flat&color=blue)
-![GitHub last commit](https://img.shields.io/github/last-commit/your-username/booster-pack-project?color=brightgreen)
-![GitHub License](https://img.shields.io/github/license/your-username/booster-pack-project?color=lightgrey)
+![GitHub stars](https://img.shields.io/github/stars/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project?style=flat&color=yellow)
+![GitHub forks](https://img.shields.io/github/forks/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project?style=flat&color=orange)
+![GitHub last commit](https://img.shields.io/github/last-commit/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project?color=brightgreen)
+![GitHub License](https://img.shields.io/github/license/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project?color=lightgrey)
 ![Docker](https://img.shields.io/badge/Docker-Enabled-blue)
 ![AWS](https://img.shields.io/badge/Deployed%20on-AWS-orange)
 ![Python](https://img.shields.io/badge/Python-3.10+-yellow)
 ![ELK Stack](https://img.shields.io/badge/ELK-Stack-success)
-![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
-![Security](https://img.shields.io/badge/security-audited-blueviolet)
 
 ---
 
@@ -29,7 +26,7 @@
 
 This solution provides **real-time observability**, **AI-driven log analytics**, and **automated alerting**, giving businesses the ability to detect performance issues and security anomalies before they impact operations.  
 
-🔗 **GitHub Repository:** [github.com/your-username/booster-pack-project](https://github.com/your-username/booster-pack-project)
+🔗 **GitHub Repository:** [github.com/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project](https://github.com/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project)
 
 ---
 
@@ -90,8 +87,8 @@ The architecture integrates log collection, processing, visualization, and alert
 
 1️⃣ **Clone the Repository:**  
 ```bash
-git clone https://github.com/your-username/booster-pack-project.git
-cd booster-pack-project
+git clone https://github.com/Mangesh-Bhattacharya/canarie-aws-cloud-threat-intelligence-project.git
+cd canarie-aws-cloud-threat-intelligence-project/GitHub-Docker
 ````
 
 2️⃣ **Deploy Containers:**
@@ -101,7 +98,7 @@ docker-compose up -d
 ```
 
 3️⃣ **Configure Log Sources:**
-Update your log inputs in `logstash.conf`.
+Update your log inputs in `logstash.conf` (in this same `GitHub-Docker/` directory).
 
 4️⃣ **Access Kibana Dashboard:**
 
