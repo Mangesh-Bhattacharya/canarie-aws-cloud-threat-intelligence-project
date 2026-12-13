@@ -18,7 +18,7 @@
 <p align="center">
   <img src="https://www.canarie.ca/wp-content/themes/canarie/img/logo.png" alt="CANARIE" height="60" />
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://ameyacloud.in/wp-content/uploads/2021/05/cropped-Ameya-white-300x83.png" alt="Ameya Cloud Solutions Inc." height="60" />
+  <img src="https://ameyacloud.in/wp-content/uploads/2021/05/cropped-Ameya-white-300x83.png" alt="Ameya Data Solutions Inc." height="60" />
 </p>
 
 ---
